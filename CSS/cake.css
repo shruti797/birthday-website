@@ -1,0 +1,87 @@
+body.cake-body {
+  background-color: #e0f7f7;
+  text-align: center;
+  overflow: hidden;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #2a7487;
+}
+
+#cakeMessage {
+  margin-top: 2rem;
+  font-size: 2rem;
+  color: #218a8a;
+}
+
+.cake {
+  position: relative;
+  width: 200px;
+  margin: 80px auto;
+}
+
+.plate {
+  width: 220px;
+  height: 20px;
+  background: #2a7487;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.layer {
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+  background: #f7b7b7;
+  margin-top: -10px;
+  position: relative;
+  z-index: 1;
+}
+
+.layer-bottom { background: #ffb6b9; }
+.layer-middle { background: #ffc8a2; }
+.layer-top { background: #ffe5b4; }
+
+.icing {
+  width: 200px;
+  height: 25px;
+  background: #fff;
+  border-radius: 10px;
+  position: relative;
+  margin-top: -10px;
+  z-index: 2;
+}
+
+.candle {
+  width: 10px;
+  height: 40px;
+  background: #29acac;
+  position: absolute;
+  top: -35px;
+  left: 95px;
+  z-index: 3;
+}
+
+.flame {
+  width: 10px;
+  height: 10px;
+  background: orange;
+  border-radius: 50%;
+  position: absolute;
+  top: -15px;
+  left: 0;
+  animation: flicker 0.3s infinite;
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(0.9); }
+}
+
+/* Confetti Canvas */
+#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 5;
+}

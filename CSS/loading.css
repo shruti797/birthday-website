@@ -1,0 +1,28 @@
+body.loading-body {
+  background-color: #29acac;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.loader {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #2a7487;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
